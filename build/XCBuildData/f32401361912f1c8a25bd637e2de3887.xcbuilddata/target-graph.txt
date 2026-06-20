@@ -1,0 +1,36 @@
+Target dependency graph (16 targets)
+Target 'DockDoor' in project 'DockDoor'
+➜ Explicit dependency on target 'MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'ConfettiSwiftUI' in project 'ConfettiSwiftUI'
+➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+➜ Explicit dependency on target 'Sparkle' in project 'Sparkle'
+➜ Explicit dependency on target 'SmoothGradient' in project 'SmoothGradient'
+➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+Target 'Defaults' in project 'Defaults'
+➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+➜ Explicit dependency on target 'Defaults_Defaults' in project 'Defaults'
+Target 'Defaults' in project 'Defaults'
+➜ Explicit dependency on target 'Defaults_Defaults' in project 'Defaults'
+Target 'Defaults_Defaults' in project 'Defaults' (no dependencies)
+Target 'SmoothGradient' in project 'SmoothGradient'
+➜ Explicit dependency on target 'SmoothGradient' in project 'SmoothGradient'
+➜ Explicit dependency on target 'SmoothGradient_SmoothGradient' in project 'SmoothGradient'
+Target 'SmoothGradient' in project 'SmoothGradient'
+➜ Explicit dependency on target 'SmoothGradient_SmoothGradient' in project 'SmoothGradient'
+Target 'SmoothGradient_SmoothGradient' in project 'SmoothGradient' (no dependencies)
+Target 'Sparkle' in project 'Sparkle' (no dependencies)
+Target 'LaunchAtLogin' in project 'LaunchAtLogin'
+➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+Target 'LaunchAtLogin' in project 'LaunchAtLogin' (no dependencies)
+Target 'ConfettiSwiftUI' in project 'ConfettiSwiftUI'
+➜ Explicit dependency on target 'ConfettiSwiftUI' in project 'ConfettiSwiftUI'
+Target 'ConfettiSwiftUI' in project 'ConfettiSwiftUI' (no dependencies)
+Target 'MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'MediaRemoteAdapter_MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'CIMediaRemote' in project 'MediaRemoteAdapter'
+Target 'MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'MediaRemoteAdapter_MediaRemoteAdapter' in project 'MediaRemoteAdapter'
+➜ Explicit dependency on target 'CIMediaRemote' in project 'MediaRemoteAdapter'
+Target 'CIMediaRemote' in project 'MediaRemoteAdapter' (no dependencies)
+Target 'MediaRemoteAdapter_MediaRemoteAdapter' in project 'MediaRemoteAdapter' (no dependencies)

@@ -1,0 +1,4 @@
+module SmoothGradient {
+header "SmoothGradient-Swift.h"
+export *
+}

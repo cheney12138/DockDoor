@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary.swiftconstvalues",
+    "dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary.d",
+    "diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary.dia",
+    "emit-module-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary-emit-module.dia",
+    "pch" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin-primary.swiftdeps"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/Sources/LaunchAtLogin/LaunchAtLogin.swift" : {
+    "index-unit-output-path" : "/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/LaunchAtLogin-Modern/build/LaunchAtLogin.build/Release/LaunchAtLogin.build/Objects-normal/arm64/LaunchAtLogin.o"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "" : {
+    "const-values" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary.swiftconstvalues",
+    "dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary.d",
+    "diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary.dia",
+    "emit-module-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary-emit-module.dia",
+    "pch" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults-primary.swiftdeps"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults+AnySerializable.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+AnySerializable.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+AnySerializable.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+AnySerializable.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults+Bridge.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Bridge.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Bridge.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Bridge.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults+Extensions.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Extensions.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Extensions.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Extensions.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults+Protocol.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Protocol.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Protocol.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+Protocol.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults+iCloud.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+iCloud.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+iCloud.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults+iCloud.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Defaults.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Defaults.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Observation+Combine.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation+Combine.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation+Combine.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation+Combine.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Observation.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Observation.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Reset.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Reset.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Reset.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Reset.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/SwiftUI.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/SwiftUI.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/SwiftUI.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/SwiftUI.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/UserDefaults.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/UserDefaults.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/UserDefaults.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/UserDefaults.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/Sources/Defaults/Utilities.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Utilities.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Utilities.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/Utilities.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "index-unit-output-path" : "/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/resource_bundle_accessor.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/Defaults/build/Defaults.build/Release/Defaults.build/Objects-normal/x86_64/resource_bundle_accessor.o"
+  }
+}

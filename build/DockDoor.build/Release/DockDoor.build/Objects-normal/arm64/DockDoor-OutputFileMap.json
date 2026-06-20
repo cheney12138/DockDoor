@@ -1,0 +1,946 @@
+{
+  "" : {
+    "const-values" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary.swiftconstvalues",
+    "dependencies" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary.d",
+    "diagnostics" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary.dia",
+    "emit-module-dependencies" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary-emit-module.dia",
+    "pch" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockDoor-primary.swiftdeps"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/AppDelegate.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppDelegate.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/AppPickerSheet.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppPickerSheet.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppPickerSheet.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppPickerSheet.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/BlurView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlurView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlurView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlurView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/CompactModeWarningBanner.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeWarningBanner.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeWarningBanner.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeWarningBanner.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/DangerButton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DangerButton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DangerButton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DangerButton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Defaults/GradientColorPaletteSettings.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettings.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettings.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettings.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Defaults/PreferencesProtocol.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreferencesProtocol.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreferencesProtocol.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreferencesProtocol.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/DynStack.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynStack.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynStack.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynStack.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/EnabledActionRowView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledActionRowView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledActionRowView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledActionRowView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/BlobLayer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlobLayer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlobLayer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BlobLayer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/CustomizableFluidGradient.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CustomizableFluidGradient.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CustomizableFluidGradient.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CustomizableFluidGradient.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/FluidGradient.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradient.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradient.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradient.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/FluidGradientView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradientView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradientView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FluidGradientView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/ResizableLayer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ResizableLayer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ResizableLayer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ResizableLayer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/GlintPlaceholderModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlintPlaceholderModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlintPlaceholderModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlintPlaceholderModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/HiddenModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HiddenModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HiddenModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HiddenModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/KeyCaptureButton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyCaptureButton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyCaptureButton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyCaptureButton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Marquee.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Marquee.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Marquee.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Marquee.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/MaterialPill.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MaterialPill.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MaterialPill.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MaterialPill.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/PermissionsView/PermissionsChecker.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsChecker.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsChecker.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsChecker.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/PermissionsView/PermissionsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/SimpleProgressBar.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SimpleProgressBar.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SimpleProgressBar.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SimpleProgressBar.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/SquiggleDivider.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SquiggleDivider.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SquiggleDivider.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SquiggleDivider.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/StackedShadow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StackedShadow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StackedShadow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StackedShadow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/StyledGroupBox.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StyledGroupBox.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StyledGroupBox.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StyledGroupBox.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/dockStyle.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/dockStyle.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/dockStyle.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/dockStyle.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/sliderSetting.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/sliderSetting.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/sliderSetting.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/sliderSetting.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/AXUIElement.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXUIElement.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXUIElement.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXUIElement.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/AXValue.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXValue.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXValue.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AXValue.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Button Styles/AccentButton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AccentButton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AccentButton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AccentButton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Button Styles/NoBtnStyle.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NoBtnStyle.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NoBtnStyle.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NoBtnStyle.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CGimage.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGimage.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGimage.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGimage.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CodableColor.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CodableColor.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CodableColor.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CodableColor.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Color.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Color.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Color.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Color.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGPoint.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGPoint.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGPoint.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGPoint.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGRect.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGRect.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGRect.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGRect.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGSize.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGSize.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGSize.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGSize.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGWindowID.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGWindowID.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGWindowID.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CGWindowID.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Formatters/NumberFormatter+Convenience.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NumberFormatter+Convenience.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NumberFormatter+Convenience.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NumberFormatter+Convenience.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/GlobalPadding.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlobalPadding.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlobalPadding.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GlobalPadding.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/NSImage.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSImage.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSImage.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSImage.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/NSScreen.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSScreen.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSScreen.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/NSScreen.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/SwiftUIUtils.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIUtils.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIUtils.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIUtils.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/View.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/View.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/View.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/View.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Models/CalendarInfo.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarInfo.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarInfo.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarInfo.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Models/MediaInfo.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaInfo.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaInfo.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaInfo.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorCoordinator.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorCoordinator.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorCoordinator.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorCoordinator.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorDockDetection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorDockDetection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorDockDetection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorDockDetection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorPositioning.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorPositioning.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorPositioning.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorPositioning.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorWindow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorWindow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorWindow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorWindow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DebugLogger.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DebugLogger.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DebugLogger.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DebugLogger.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockLocker.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLocker.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLocker.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLocker.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockObserver+CmdTab.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver+CmdTab.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver+CmdTab.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver+CmdTab.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockObserver.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockObserver.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockUtils.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockUtils.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockUtils.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockUtils.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/KeybindHelper.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeybindHelper.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeybindHelper.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeybindHelper.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/KeyboardLabel.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyboardLabel.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyboardLabel.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyboardLabel.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/LimitedTaskGroup.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LimitedTaskGroup.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LimitedTaskGroup.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LimitedTaskGroup.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Media/MediaRemoteService.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaRemoteService.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaRemoteService.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaRemoteService.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/MessageUtil.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MessageUtil.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MessageUtil.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MessageUtil.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Misc Utils.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Misc Utils.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Misc Utils.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Misc Utils.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/PrivateApis.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PrivateApis.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PrivateApis.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PrivateApis.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ScriptCommands.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScriptCommands.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScriptCommands.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScriptCommands.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/StringMatchingUtil.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StringMatchingUtil.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StringMatchingUtil.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/StringMatchingUtil.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/SystemPreferencesHelper.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SystemPreferencesHelper.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SystemPreferencesHelper.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SystemPreferencesHelper.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/UpdaterState.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdaterState.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdaterState.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdaterState.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/LiveWindowCapture.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LiveWindowCapture.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LiveWindowCapture.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/LiveWindowCapture.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/SpaceWindowCacheManager.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SpaceWindowCacheManager.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SpaceWindowCacheManager.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SpaceWindowCacheManager.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/SwiftUIWindow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIWindow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIWindow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SwiftUIWindow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowDiscoveryShared.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDiscoveryShared.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDiscoveryShared.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDiscoveryShared.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowInfo.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowInfo.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowInfo.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowInfo.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowManipulationObservers.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowManipulationObservers.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowManipulationObservers.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowManipulationObservers.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowOrderPersistence.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowOrderPersistence.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowOrderPersistence.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowOrderPersistence.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowSeeder.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSeeder.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSeeder.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSeeder.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window Management/WindowUtil.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowUtil.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowUtil.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowUtil.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/CmdTabFocus Overlay/CmdTabFocusFullOverlayView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabFocusFullOverlayView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabFocusFullOverlayView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabFocusFullOverlayView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/CmdTabFocus Overlay/KeyHintRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyHintRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyHintRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/KeyHintRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/BaseHoverContainer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseHoverContainer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseHoverContainer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseHoverContainer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/DragPreviewCoordinator.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DragPreviewCoordinator.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DragPreviewCoordinator.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DragPreviewCoordinator.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/FullSizePreviewView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FullSizePreviewView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FullSizePreviewView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FullSizePreviewView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/SearchWindow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SearchWindow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SearchWindow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SearchWindow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/SharedHoverAppTitle.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverAppTitle.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverAppTitle.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverAppTitle.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/SharedHoverUtils.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverUtils.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverUtils.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedHoverUtils.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/SharedPreviewWindowCoordinator.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedPreviewWindowCoordinator.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedPreviewWindowCoordinator.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SharedPreviewWindowCoordinator.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/Traffic Light Buttons.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Traffic Light Buttons.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Traffic Light Buttons.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Traffic Light Buttons.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Shared Components/WidgetHoverContainer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetHoverContainer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetHoverContainer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetHoverContainer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarContentView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarContentView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarContentView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarContentView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarEmbeddedView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmbeddedView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmbeddedView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmbeddedView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarEmptyState.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmptyState.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmptyState.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEmptyState.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarEventRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEventRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEventRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarEventRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarFullView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarFullView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarFullView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarFullView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarPermissionView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarPermissionView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarPermissionView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarPermissionView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarSkeleton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarSkeleton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarSkeleton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarSkeleton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Calendar/CalendarView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CalendarView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Folder/FolderWidgetModel.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetModel.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetModel.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetModel.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Folder/FolderWidgetView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FolderWidgetView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/AudioOutputDevice.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AudioOutputDevice.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AudioOutputDevice.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AudioOutputDevice.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaArtworkView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaArtworkView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaArtworkView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaArtworkView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlButton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlButtonRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButtonRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButtonRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlButtonRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlsEmbeddedView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsEmbeddedView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsEmbeddedView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsEmbeddedView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlsFullView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsFullView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsFullView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsFullView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlsSkeleton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsSkeleton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsSkeleton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsSkeleton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaControlsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaControlsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaLyricsButton.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsButton.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsButton.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsButton.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaLyricsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaLyricsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaPlaybackControls.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaPlaybackControls.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaPlaybackControls.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaPlaybackControls.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/MediaProgressBar.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaProgressBar.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaProgressBar.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MediaProgressBar.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Media/VolumeScrollModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/VolumeScrollModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/VolumeScrollModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/VolumeScrollModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Pinnable/PinnableView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnableView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnableView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnableView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/Special Hover Windows/Pinnable/PinnedWindowDelegate.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnedWindowDelegate.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnedWindowDelegate.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PinnedWindowDelegate.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/DynamicWindowFrameModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynamicWindowFrameModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynamicWindowFrameModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DynamicWindowFrameModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/MouseEventModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseEventModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseEventModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseEventModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/PreviewStateCoordinator.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreviewStateCoordinator.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreviewStateCoordinator.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PreviewStateCoordinator.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/TrackpadGestureModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/TrackpadGestureModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/TrackpadGestureModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/TrackpadGestureModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/Window Image Sizing Calculations.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Window Image Sizing Calculations.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Window Image Sizing Calculations.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/Window Image Sizing Calculations.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview Supporting/WindowDismissalContainer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDismissalContainer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDismissalContainer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowDismissalContainer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreview.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreview.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreview.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreview.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreviewCompact.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewCompact.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewCompact.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewCompact.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreviewHoverContainer.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewHoverContainer.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewHoverContainer.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewHoverContainer.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowPreviewInteractionModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewInteractionModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewInteractionModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowPreviewInteractionModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover Window/WindowlessAppPreview.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowlessAppPreview.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowlessAppPreview.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowlessAppPreview.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/FirstTimeView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/FirstTimeViewAppIcon.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeViewAppIcon.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeViewAppIcon.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeViewAppIcon.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/OnboardingWindow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/OnboardingWindow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/OnboardingWindow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/OnboardingWindow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimeCongratsTabView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeCongratsTabView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeCongratsTabView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeCongratsTabView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimeIntroTabView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeIntroTabView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeIntroTabView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimeIntroTabView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimePermissionsTabView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimePermissionsTabView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimePermissionsTabView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FirstTimePermissionsTabView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/ActiveAppIndicatorSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ActiveAppIndicatorSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/AdvancedSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/AdvancedAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AdvancedAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/BackgroundAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BackgroundAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BackgroundAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BackgroundAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/CmdTabAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/CompactModeSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CompactModeSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/DockPreviewAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/EnabledButtonsCheckboxes.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledButtonsCheckboxes.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledButtonsCheckboxes.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/EnabledButtonsCheckboxes.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/GeneralAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneralAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneralAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneralAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/WindowSizeSettingsSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSizeSettingsSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSizeSettingsSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSizeSettingsSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/WindowSwitcherAppearanceSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherAppearanceSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherAppearanceSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherAppearanceSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/AppearanceSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppearanceSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppearanceSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/AppearanceSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/CmdTabSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdTabSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/DockLockingSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLockingSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLockingSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockLockingSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/DockPreviewsSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewsSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewsSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewsSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/FiltersSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FiltersSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FiltersSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/FiltersSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/CmdKeyShortcutsSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdKeyShortcutsSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdKeyShortcutsSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/CmdKeyShortcutsSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/DockPreviewGesturesSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewGesturesSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewGesturesSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockPreviewGesturesSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/DockScrollGestureSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockScrollGestureSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockScrollGestureSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DockScrollGestureSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/GestureSettingsSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GestureSettingsSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GestureSettingsSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GestureSettingsSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/MouseActionsSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseActionsSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseActionsSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MouseActionsSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/WindowSwitcherGesturesSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherGesturesSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherGesturesSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherGesturesSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/WindowSwitcherKeybindSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherKeybindSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherKeybindSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherKeybindSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/GesturesAndKeybindsSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GesturesAndKeybindsSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GesturesAndKeybindsSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GesturesAndKeybindsSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/GradientColorPaletteSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GradientColorPaletteSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/BaseSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BaseSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/BugAndFeatureReporting.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BugAndFeatureReporting.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BugAndFeatureReporting.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/BugAndFeatureReporting.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/DonationView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DonationView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DonationView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/DonationView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/HelpSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HelpSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HelpSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/HelpSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/ScreenRecordWarningView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScreenRecordWarningView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScreenRecordWarningView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/ScreenRecordWarningView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/UniformCardView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UniformCardView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UniformCardView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UniformCardView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/MainSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MainSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MainSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/MainSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/PermissionsSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/PermissionsSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchCatalog.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchCatalog.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchCatalog.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchCatalog.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchEngine.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchEngine.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchEngine.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchEngine.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchItem.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchItem.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchItem.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchItem.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchResultsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchResultsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchResultsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchResultsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchTargetModifier.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchTargetModifier.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchTargetModifier.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSearchTargetModifier.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/SettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsGroup.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsGroup.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsGroup.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsGroup.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsIcon.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIcon.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIcon.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIcon.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsIllustratedRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsIllustratedToggle.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedToggle.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedToggle.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsIllustratedToggle.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsLinkRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsLinkRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsLinkRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsLinkRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsMockPreview.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsMockPreview.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsMockPreview.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsMockPreview.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsNote.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsNote.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsNote.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsNote.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsPickerRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsPickerRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsPickerRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsPickerRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsSliderRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSliderRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSliderRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsSliderRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SettingsToggleRow.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsToggleRow.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsToggleRow.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SettingsToggleRow.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared Components/SupportLinksSection.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportLinksSection.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportLinksSection.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportLinksSection.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/SupportSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/SupportSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/UpdateSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdateSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdateSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/UpdateSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WidgetSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WidgetSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WindowSwitcherBehaviorSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherBehaviorSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherBehaviorSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherBehaviorSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WindowSwitcherSettingsView.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherSettingsView.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherSettingsView.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/WindowSwitcherSettingsView.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/consts.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/consts.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/consts.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/consts.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/main.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/main.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/DerivedSources/GeneratedStringSymbols_Localizable.swift" : {
+    "index-unit-output-path" : "/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o",
+    "llvm-bc" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.bc",
+    "object" : "/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o"
+  }
+}

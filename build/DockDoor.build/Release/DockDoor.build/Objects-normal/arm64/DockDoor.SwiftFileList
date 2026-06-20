@@ -1,0 +1,187 @@
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Media/MediaRemoteService.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ScriptCommands.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorCoordinator.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorDockDetection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorPositioning.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/ActiveAppIndicator/ActiveAppIndicatorWindow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/ActiveAppIndicatorSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/AppearanceSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DebugLogger.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlsEmbeddedView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/SwiftUIWindow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaPlaybackControls.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/PermissionsSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/NSScreen.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/WindowDismissalContainer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Button\ Styles/NoBtnStyle.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/StackedShadow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/BaseHoverContainer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/MaterialPill.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaLyricsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/SettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarSkeleton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlsSkeleton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/MouseEventModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Color.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimeCongratsTabView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/PermissionsView/PermissionsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/SwiftUIUtils.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/CustomizableFluidGradient.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/DangerButton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/KeyCaptureButton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/AppPickerSheet.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/FiltersSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaArtworkView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Pinnable/PinnableView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/FirstTimeViewAppIcon.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Button\ Styles/AccentButton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlsFullView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowManipulationObservers.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/GesturesAndKeybindsSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/ScreenRecordWarningView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/sliderSetting.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/AXValue.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsIllustratedToggle.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/CmdTabFocus\ Overlay/KeyHintRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/MessageUtil.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarEmptyState.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WidgetSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Folder/FolderWidgetModel.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarEmbeddedView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/AXUIElement.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/PermissionsView/PermissionsChecker.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/BlurView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Models/MediaInfo.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/GradientColorPaletteSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Misc\ Utils.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/TrackpadGestureModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/dockStyle.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/SpaceWindowCacheManager.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockObserver+CmdTab.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Marquee.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowInfo.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/VolumeScrollModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CodableColor.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/HiddenModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/UpdaterState.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/PreviewStateCoordinator.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/LimitedTaskGroup.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/GlintPlaceholderModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/NSImage.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Defaults/PreferencesProtocol.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/Formatters/NumberFormatter+Convenience.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/EnabledActionRowView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/View.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/SquiggleDivider.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarContentView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/CompactModeWarningBanner.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockObserver.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlButton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaLyricsButton.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/consts.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Pinnable/PinnedWindowDelegate.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CGimage.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/AppDelegate.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGRect.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/Window\ Image\ Sizing\ Calculations.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimeIntroTabView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/SupportSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaProgressBar.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/LiveWindowCapture.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/UniformCardView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowDiscoveryShared.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/MediaControlButtonRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/GlobalPadding.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/SharedHoverUtils.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/SharedPreviewWindowCoordinator.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/BaseSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchItem.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchEngine.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchTargetModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchResultsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Search/SettingsSearchCatalog.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/main.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview\ Supporting/DynamicWindowFrameModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/KeybindHelper.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/StringMatchingUtil.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarFullView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/PrivateApis.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/FluidGradient.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/SharedHoverAppTitle.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/WidgetHoverContainer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Folder/FolderWidgetView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/ResizableLayer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/FluidGradientView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/FluidGradient/BlobLayer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/KeyboardLabel.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/Tabs/FirstTimePermissionsTabView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGSize.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/DynStack.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/Traffic\ Light\ Buttons.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WindowSwitcherSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockUtils.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/DragPreviewCoordinator.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreviewHoverContainer.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/FullSizePreviewView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/BugAndFeatureReporting.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGPoint.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/DonationView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Media/AudioOutputDevice.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Models/CalendarInfo.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsIllustratedRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsGroup.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsMockPreview.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsIcon.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsToggleRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsSliderRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsPickerRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsNote.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SettingsLinkRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Shared\ Components/SupportLinksSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/GeneralAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/WindowSizeSettingsSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/CompactModeSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/DockPreviewAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/WindowSwitcherAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/CmdTabAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/AdvancedAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/BackgroundAppearanceSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Appearance/EnabledButtonsCheckboxes.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/DockScrollGestureSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/DockPreviewGesturesSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/WindowSwitcherGesturesSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/GestureSettingsSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/MouseActionsSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/CmdKeyShortcutsSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Gestures/WindowSwitcherKeybindSection.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/FirstTimeView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Intro/OnboardingWindow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Shared\ Components/SearchWindow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreviewInteractionModifier.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreview.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/Defaults/GradientColorPaletteSettings.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/MainSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/DockPreviewsSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/WindowSwitcherBehaviorSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/CmdTabSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/AdvancedSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowUtil.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/Help/HelpSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowSeeder.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/Window\ Management/WindowOrderPersistence.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarEventRow.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/SimpleProgressBar.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/UpdateSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Components/StyledGroupBox.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/SystemPreferencesHelper.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Extensions/CoreGraphics/CGWindowID.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/Special\ Hover\ Windows/Calendar/CalendarPermissionView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/CmdTabFocus\ Overlay/CmdTabFocusFullOverlayView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowPreviewCompact.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Hover\ Window/WindowlessAppPreview.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Utilities/DockLocker.swift
+/Users/qychen/code/dockdoor/DockDoor-main/DockDoor/Views/Settings/DockLockingSettingsView.swift
+/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/DerivedSources/GeneratedAssetSymbols.swift
+/Users/qychen/code/dockdoor/DockDoor-main/build/DockDoor.build/Release/DockDoor.build/DerivedSources/GeneratedStringSymbols_Localizable.swift

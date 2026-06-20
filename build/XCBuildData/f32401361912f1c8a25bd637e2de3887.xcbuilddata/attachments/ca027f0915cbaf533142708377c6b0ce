@@ -1,0 +1,4 @@
+module CIMediaRemote {
+umbrella "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/mediaremote-adapter/Sources/CIMediaRemote/include"
+export *
+}

@@ -1,0 +1,36 @@
+{
+  "" : {
+    "const-values" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary.swiftconstvalues",
+    "dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary.d",
+    "diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary.dia",
+    "emit-module-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary-emit-module.dia",
+    "pch" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI-primary.swiftdeps"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/Sources/ConfettiSwiftUI.swift" : {
+    "index-unit-output-path" : "/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/ConfettiSwiftUI.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/Sources/Shapes/RoundedCross.swift" : {
+    "index-unit-output-path" : "/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/RoundedCross.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/RoundedCross.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/RoundedCross.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/Sources/Shapes/SlimRectangle.swift" : {
+    "index-unit-output-path" : "/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/SlimRectangle.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/SlimRectangle.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/SlimRectangle.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/Sources/Shapes/Triangle.swift" : {
+    "index-unit-output-path" : "/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/Triangle.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/Triangle.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/Triangle.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/Sources/View+ConfettiCannon.swift" : {
+    "index-unit-output-path" : "/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/View+ConfettiCannon.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/View+ConfettiCannon.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/ConfettiSwiftUI/build/ConfettiSwiftUI.build/Release/ConfettiSwiftUI.build/Objects-normal/x86_64/View+ConfettiCannon.o"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "" : {
+    "const-values" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary.swiftconstvalues",
+    "dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary.d",
+    "diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary.dia",
+    "emit-module-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary-emit-module.dia",
+    "pch" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothGradient-primary.swiftdeps"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/Sources/SmoothGradient/CubicBezierCurve.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/CubicBezierCurve.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/CubicBezierCurve.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/CubicBezierCurve.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/Sources/SmoothGradient/Curve.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Curve.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Curve.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Curve.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/Sources/SmoothGradient/Gradient+Smooth.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Gradient+Smooth.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Gradient+Smooth.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/Gradient+Smooth.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/Sources/SmoothGradient/GradientInterpolator.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/GradientInterpolator.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/GradientInterpolator.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/GradientInterpolator.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/Sources/SmoothGradient/SmoothLinearGradient.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothLinearGradient.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothLinearGradient.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/SmoothLinearGradient.o"
+  },
+  "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "index-unit-output-path" : "/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/resource_bundle_accessor.bc",
+    "object" : "/Users/qychen/Library/Developer/Xcode/DerivedData/DockDoor-ccinxnwyckssbyglhdpmxzjcknpf/SourcePackages/checkouts/SmoothGradient/build/SmoothGradient.build/Release/SmoothGradient.build/Objects-normal/x86_64/resource_bundle_accessor.o"
+  }
+}
